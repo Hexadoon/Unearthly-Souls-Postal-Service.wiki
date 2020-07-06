@@ -1,6 +1,6 @@
 Welcome to the hell-mail wiki!
 
-## [[Contact Information]]
 ## [[Concept Statement]]
+## [[Contact Information]]
 ## [[Meeting Schedules]]
 ## [[Meeting Notes]]
