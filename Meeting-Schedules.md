@@ -1,1 +1,1 @@
-Here is where the meeting schedules will go!
+We hold our meetings, in general, every Monday, Wednesday, and Friday at 1:30 PM.
