@@ -1,3 +1,45 @@
+**Friday**
+**7/11/2020**
+**1:30 - 2:10**
+
+- Introductions with Yeji!
+- Meetings will be scheduled regularly MWF 1:30
+
+Mike sharing initial frame
+- Lindsay: wants conveyor belt to stretch across entirety (the packages go out of frame if you miss them)
+- Lindsay: thinking more pixel-y art style
+- Lindsay: likes the colors and are bright
+- Lindsay: You could have a chute instead of just a trash can
+- Yeji: Font of numbers
+- Vivian: How to incorporate the colors with the theme
+- Vivian: UI would be interesting with parcel size, may need to fix
+- Lindsay: Want perspective to be more angled (top down)
+- Claw puts parcels into mailboxes/trashcan
+- Need more room
+- Lindsay: likes color of packages
+
+- Connecting visuals: Mike and Yeji should decide what they each want to work on 
+- Connecting visuals: Use same color codes
+
+- Location symbols: each associated with locations
+- how should each symbol be related to location?
+- Fine with just rejection stamp, approval would be mailboxes
+
+Maggie SD:
+- Has conveyor belt working
+- Has score working
+- Timed to 60 seconds, score resets if you don't have 10 packages
+- Issues: 2 boxes close together, you should just pick up one box at a time
+- Package should be taken off conveyor belt when selected
+- X ray for looking into package: cool visuals going on
+
+Labels for Shipping Label
+- Number of sender/recipient names to have for randomizer: we should discuss next week
+- Better without images so don't have to worry about text wrapping
+
+
+***
+
 **Wednesday**
 **7/9/2020**
 **1:30 - 2:00**
