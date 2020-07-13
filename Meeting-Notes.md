@@ -1,3 +1,32 @@
+**Monday**
+**7/14/2020**
+**1:30 - 2:00**
+- Lindsay threw down sender/recipient names for package labels
+- Lindsay put down design ideas for Grim Reaper
+- Lindsay put threw ideas down for the beginning of the game
+
+Grim Reaper Character
+- Art Style Inspo: more comfortable, modern look for Grim Reaper, but likes the pixelated design (reference doc)
+- Bones and stuff but with more human clothing (skull)
+
+Labeling System
+- Label Objects
+- Maggie needs to look up how to set sizes correctly for labels
+- Yeji wanted to work on Location Symbols (official, and small changed version)
+- Help/needs: Posters in background and they can see all the info. Like you pause the game while you view the info
+- We need to do designs for posters
+
+What goes on table?
+- Xray machine will go on table
+- A tool on the table (ex. punch out card) brings you back to the menu
+
+Things to get done this week: 
+- Maggie: Randomizing of addresses, and can start adding symbols, menu things/punch out card
+- Mike: Work on objects, mockup of Grim Reaper
+- Yeji: Location symbols
+
+
+***
 **Friday**
 **7/11/2020**
 **1:30 - 2:10**
