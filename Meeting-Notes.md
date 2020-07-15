@@ -1,3 +1,37 @@
+**Wednesday**
+**7/16/2020**
+**1:30 - 2:00**
+Mike:
+- Files are on Github
+- Lindsay: change eyes on Grim Reaper, adjust face a bit, likes the clothes/style
+- Adding dimension but color
+- Play around with cool/warm colors, simple plates of color
+- Using line weights like with drawing but with color
+- Claw/chute: depends on background color
+Yeji:
+- Started background, but haven't really started pixelating it
+- Did a couple more stamps for the location (has 4-6 done)
+- can isolate/change colors/elements for symbols to make it more random
+Maggie:
+- Added buttons for poster/punch out cards, and able to close it
+- Conveyor belt and text on packages
+
+Tasks for Next Week:
+Maggie:
+- Sorting
+- Rejection Stamp
+Mike:
+- NPCs?
+- object for actual letters
+- updates to packages, have the label somewhere (white patch?)
+- reiterate designs
+Yeji:
+- location symbols
+- poster 
+- prioritize getting background done
+
+***
+
 **Monday**
 **7/14/2020**
 **1:30 - 2:00**
