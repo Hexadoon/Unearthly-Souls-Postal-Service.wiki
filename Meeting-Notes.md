@@ -24,7 +24,7 @@ Mike:
 - NPCs?
 - object for actual letters
 - updates to packages, have the label somewhere (white patch?)
-- reiterate designs
+- new iterations for designs
 Yeji:
 - location symbols
 - poster 
