@@ -1,5 +1,36 @@
+**Friday**
+**7/17/2020**
+**1:30 - 2:00**
+Mike: 
+- Did some work on Grim Reaper
+- Lindsay liked letters instead of open letters
+For next week: 
+- Background for labels
+- Close up of front of envelopes
+- Would probably be good to have a little label to show they are already labelled
+
+Yeji:
+- Finished posters but couldn't get background done
+For next week: 
+- Aim to have background done next week
+- Add pictures to Github
+
+Maggie:
+- Did sorting
+- Dragging into the mailboxes work really cool!
+- Maintenance on compound 
+For next week:
+- Thinking about Xray mechanics
+- Rejection Stamp
+
+If we have time:
+- Animation fire in the beginning as conversation is going on?
+- Mechanics for how the game gets progressively harder over time (through timing)
+
+***
+
 **Wednesday**
-**7/16/2020**
+**7/15/2020**
 **1:30 - 2:00**
 Mike:
 - Files are on Github
