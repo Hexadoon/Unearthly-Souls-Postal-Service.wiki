@@ -1,6 +1,7 @@
 **Friday**
 **7/17/2020**
 **1:30 - 2:00**
+
 Mike: 
 - Did some work on Grim Reaper
 - Lindsay liked letters instead of open letters
