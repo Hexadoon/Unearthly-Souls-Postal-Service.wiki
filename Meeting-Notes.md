@@ -1,3 +1,20 @@
+**Monday**
+**7/20/2020**
+**1:30 - 2:00**
+
+- Lindsay will post inspiration pictures for the contraband items we think would be good to have in the packages for the player to scan
+- Discussed slight changes to package design - need label area
+
+Maggie:
+- Work on rejection stamp mechanism
+- Finalizing letter and packages mechanics
+
+Mike:
+- Designing contraband items and their x-ray versions
+
+Yeji:
+- Finalizing design for background
+
 **Friday**
 **7/17/2020**
 **1:30 - 2:00**
