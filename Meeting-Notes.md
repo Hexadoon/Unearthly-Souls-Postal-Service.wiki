@@ -1,3 +1,34 @@
+**Wednesday**
+**7/21/2020**
+**1:30-2:00**
+
+Yeji: 
+- Add chute for boxes
+- Add punchout cards, rejection tools/stamps
+- Toolbar almost?
+- Shift clock up a bit
+- Add cabinets
+
+Mike: 
+- Painting
+- Get the time to move? Good way to keep time and let them know how long they have left
+- Rejection stamp/punch out cards
+- Xray machine (like goggles)
+- Lindsay: send hex colors for XRay machine
+
+Maggie:
+- PMs should test game
+- Wants to start on Xray mechanics for Friday
+- Scenes / dialogue?
+
+Vivian:
+- Continue editing How to Play
+
+For next week:
+- Start Screen
+
+***
+
 **Monday**
 **7/20/2020**
 **1:30 - 2:00**
@@ -14,6 +45,8 @@ Mike:
 
 Yeji:
 - Finalizing design for background
+
+***
 
 **Friday**
 **7/17/2020**
