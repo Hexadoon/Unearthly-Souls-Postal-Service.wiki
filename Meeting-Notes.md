@@ -1,6 +1,25 @@
+**Friday**
+**7/24/2020**
+**1:30 - 2:00**
+
 **Wednesday**
 **7/21/2020**
 **1:30-2:00**
+
+Mike:
+- inverted colors in Illustrator, then edited in Photoshop
+- Did Xray Goggles, Punch out card, rejection stamp
+- Making punch out card into 8bit was difficult
+
+Yeji: 
+- has updated background/ideas to toolbar
+
+Maggie:
+- The Xray thing works!
+- Maybe less objects in box (gradually get harder, but start with 1 or 2 is ok?)
+- Doesn't have to be full screen, depends on what background looks like
+
+***
 
 Yeji: 
 - Add chute for boxes
