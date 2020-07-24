@@ -2,10 +2,6 @@
 **7/24/2020**
 **1:30 - 2:00**
 
-**Wednesday**
-**7/21/2020**
-**1:30-2:00**
-
 Mike:
 - inverted colors in Illustrator, then edited in Photoshop
 - Did Xray Goggles, Punch out card, rejection stamp
@@ -20,6 +16,9 @@ Maggie:
 - Doesn't have to be full screen, depends on what background looks like
 
 ***
+**Wednesday**
+**7/21/2020**
+**1:30-2:00**
 
 Yeji: 
 - Add chute for boxes
