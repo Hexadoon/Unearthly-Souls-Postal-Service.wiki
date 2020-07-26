@@ -1,4 +1,4 @@
-Welcome to the hell-mail wiki!
+Welcome to the U.S.P.S (Unearthly Souls Postal Service) wiki!
 
 ## [[Concept Statement]]
 ## [[Contact Information]]
