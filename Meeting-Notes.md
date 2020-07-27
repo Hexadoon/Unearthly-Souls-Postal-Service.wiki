@@ -1,3 +1,23 @@
+**Monday**
+**7/27/2020**
+**1:30 - 2:00**
+
+Yeji:
+- Fix tool bar (remove scissors, add space for punch out card)
+- Take out and replace chute that Mike designs
+- Readjust elements of background as needed (aka make mailboxes bigger, move poster positioning)
+- Animation for Maggie of the conveyor belt
+- Start screen
+
+Mike:
+- Redesigning trash chute (with reference photos from Yeji)
+- Graphics for control menus (two different menus: the "?" menu at the end of the toolbar and the "General Controls" menu found in the start screen and the pause menu)
+
+Maggie:
+- Adjust elements of game as needed to fit to background
+- Add Start Screen and Controls Menu when available
+- Possibly add sounds? I'll see what I can find for sounds
+
 **Friday**
 **7/24/2020**
 **1:30 - 2:00**
